@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0141-linked-list-cycle) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0001-two-sum) |
+| [0042-trapping-rain-water](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0073-set-matrix-zeroes) |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
@@ -357,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0042-trapping-rain-water) |
 | [0509-fibonacci-number](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/Adarsh-Singh8616/leetcode/tree/master/1025-divisor-game) |
 ## Brainteaser
@@ -380,4 +384,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0509-fibonacci-number) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
