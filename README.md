@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0509-fibonacci-number) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0206-reverse-linked-list) |
 | [0326-power-of-three](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0509-fibonacci-number) |
 ## Prefix Sum
 |  |
@@ -350,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0078-subsets) |
+| [0342-power-of-four](https://github.com/Adarsh-Singh8616/leetcode/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Adarsh-Singh8616/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Adarsh-Singh8616/leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Euclidean Algorithm
